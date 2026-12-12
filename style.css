@@ -1,0 +1,84 @@
+#weltkarte{
+  width: 100vw;
+  height: 100vh;
+}
+
+#continent_button *{
+  background: none;
+  border-radius: 100%;
+  width: 50px;
+  height: 50px;
+  border: none;
+}
+#north_america{
+  position: absolute;
+  top: 2px;
+  left: 120px;
+  width: 540px;
+  height: 250px;
+  transform: rotate(350deg);
+}
+#south_america{
+  position: absolute;
+  top: 250px;
+  width: 210px;
+  height: 250px;
+  left: 330px;
+}
+
+#antarctica{
+  position: absolute;
+  top: 540px;
+  width: 850px;
+  left: 310px;
+  height: 50px;
+  border-radius: 35px;
+}
+
+#africa{
+  position: absolute;
+  top: 149px;
+  width: 230px;
+  height: 300px;
+  left: 620px;
+  transform: rotate(330deg);
+}
+
+#australia{
+  position: absolute;
+  top: 335px;
+  width: 270px;
+  height: 160px;
+  left: 1060px;
+}
+
+#asia{
+  position: absolute;
+  top: 10px;
+  width: 470px;
+  left: 780px;
+  height: 320px;
+  transform: rotate(10deg);
+}
+
+#europe{
+  position: absolute;
+  top: 25px;
+  width: 100px;
+  left: 670px;
+  height: 170px;
+  transform: rotate(60deg);
+}
+
+img{
+  display: none;
+  width: 405px;
+  height: auto;
+  border-radius: 25px;
+  float: left;
+  margin: 5px;
+}
+
+#weltkarte{
+  display: block;
+}
